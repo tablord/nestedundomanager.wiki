@@ -13,4 +13,4 @@ Ace comes with an undo manager. the challenge is that if your page has itself an
 all this has to be undone / redo in the same consistent manner
 
 ### Ace Undo Manager
-Ace editor can have multiple session 
+Ace editor can have multiple session
